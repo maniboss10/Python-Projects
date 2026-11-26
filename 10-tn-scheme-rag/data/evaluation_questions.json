@@ -1,0 +1,53 @@
+
+[
+    {
+        "id": 1,
+        "category": "Scheme Discovery",
+        "question": "What training schemes are available for farmers?"
+    },
+    {
+        "id": 2,
+        "category": "Eligibility",
+        "question": "What is the eligibility for the Training to Farmers scheme?"
+    },
+    {
+        "id": 3,
+        "category": "Application Process",
+        "question": "How can I apply for the Training to Farmers scheme?"
+    },
+    {
+        "id": 4,
+        "category": "Financial Benefits",
+        "question": "What is the funding pattern for the Training to Farmers scheme?"
+    },
+    {
+        "id": 5,
+        "category": "Beneficiaries",
+        "question": "What government schemes are available for small and marginal farmers?"
+    },
+    {
+        "id": 6,
+        "category": "Women Welfare",
+        "question": "What schemes are available for women farmers?"
+    },
+    {
+        "id": 7,
+        "category": "Agriculture",
+        "question": "What government benefits are available for maize growing farmers?"
+    },
+    {
+        "id": 8,
+        "category": "MSME",
+        "question": "What subsidies are available for small scale industries?"
+    },
+    {
+        "id": 9,
+        "category": "Department",
+        "question": "What schemes are managed by the Agriculture and Farmers Welfare Department?"
+    },
+    {
+        "id": 10,
+        "category": "Tamil Language",
+        "question": "விவசாயிகளுக்கு என்ன அரசு திட்டங்கள் உள்ளன?"
+    }
+]

@@ -1,0 +1,119 @@
+{
+    "evaluated_at": "2026-11-26T18:54:45.847945+00:00",
+    "evaluation_model": "gpt-4.1-mini",
+    "thresholds": {
+        "answer_relevancy": 0.8,
+        "faithfulness": 0.85,
+        "contextual_relevancy": 0.7
+    },
+    "summary": {
+        "hybrid": {
+            "total_questions": 1,
+            "completed_questions": 1,
+            "error_count": 0,
+            "passed_questions": 0,
+            "pass_rate": 0.0,
+            "average_answer_relevancy": 1.0,
+            "average_faithfulness": 1.0,
+            "average_contextual_relevancy": 0.6702,
+            "average_response_time_seconds": 7.73
+        }
+    },
+    "results": [
+        {
+            "question_id": 1,
+            "category": "Scheme Discovery",
+            "question": "What training schemes are available for farmers?",
+            "mode": "hybrid",
+            "answer": "The following training schemes are available for farmers under the Agriculture - Farmers Welfare Department of Tamil Nadu:\n\n1. **Training to Farmers**\n   - **Benefit:** Rs.300 per farmer for 2 days.\n   - **Eligibility:** All maize growing farmers in specified districts (Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli, Thoothukudi). Preference to Small/Marginal farmers, SC/ST (24%), and women farmers/groups (20%).\n   - **Application:** Submit to Assistant Agricultural Officer at village/block level or higher agricultural officers.\n   - **Source:** https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==\n\n2. **Farmers Training**\n   - **Benefit:** Rs.5000 per training for a cluster of 50 farmers/agricultural labourers.\n   - **Eligibility:** Farmers and agricultural labourers.\n   - **Application:** Submit to Assistant Agricultural Officer at village/block level or higher agricultural officers.\n   - **Source:** https://www.tn.gov.in/scheme_details.php?id=MTA0NA==\n\n3. **Training of Farmers on Pulses Production Technologies**\n   - **Benefit:** Rs.15000 per batch of 50 farmers.\n   - **Eligibility:** Farmers raising seed farms with pulses crop. SC/ST (24%) and farm women (20%) benefits ensured.\n   - **Application:** Submit to Assistant Agricultural Officer at village/block level or higher agricultural officers.\n   - **Source:** https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==\n\n4. **Integrated Pest Management Demonstration cum Training**\n   - **Benefit:** Rs.17000 for 30 farmers per demonstration and training.\n   - **Eligibility:** Farmers.\n   - **Application:** Submit to Assistant Agricultural Officer at village/block level or higher agricultural officers.\n   - **Source:** https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==\n\n5. **Farmers Interest Group (FIG)**\n   - **Benefit:** Rs.400 to Rs.20,000 per group for office equipment, training, ID cards, and meetings.\n   - **Eligibility:** Groups of 15 farmers for agricultural crops.\n   - **Application:** Submit to Assistant Agricultural Officer at village/block level or higher agricultural officers.\n   - **Source:** https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==\n\nThese schemes provide financial assistance and training opportunities to improve farmers' skills and productivity. Applications are generally submitted through local agricultural officers.\n\nIf you want details on any specific scheme or application process, please let me know!",
+            "sources": [
+                {
+                    "scheme_name": "Training to Farmers",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+                    "retrieved_by": [
+                        "Vector"
+                    ]
+                },
+                {
+                    "scheme_name": "Farmers Training",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+                    "retrieved_by": [
+                        "Vector",
+                        "Graph"
+                    ]
+                },
+                {
+                    "scheme_name": "Training of Farmers on Pulses Production Technologies",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+                    "retrieved_by": [
+                        "Vector"
+                    ]
+                },
+                {
+                    "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MzE=",
+                    "retrieved_by": [
+                        "Vector",
+                        "Graph"
+                    ]
+                },
+                {
+                    "scheme_name": "Farmers Interest Group (FIG)",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+                    "retrieved_by": [
+                        "Graph"
+                    ]
+                },
+                {
+                    "scheme_name": "Integrated Pest Management Demonstration cum Training",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+                    "retrieved_by": [
+                        "Graph"
+                    ]
+                },
+                {
+                    "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+                    "source_url": "https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==",
+                    "retrieved_by": [
+                        "Graph"
+                    ]
+                }
+            ],
+            "retrieval_context": [
+                "Scheme: Training to Farmers\nScheme: Training to Farmers\nScheme Name: Training to Farmers\nDepartment: Agriculture - Farmers Welfare Department\nOrganisation: Department\nSponsored By: State\nFunding Pattern: Rs.300 per farmer for 2 days.\nBeneficiaries: Farmers\nBenefit Type: Grants\nApplication Process: The application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+                "Scheme: Training to Farmers\nScheme: Training to Farmers\nDescription: All maize growing farmers are eligible to avail of the subsidy under this scheme in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi. Preference will be given to Small/Marginal farmers 24% flow to SC/ST farmers will be ensured 20% flow to women farmers/ women groups",
+                "Scheme: Farmers Training\nScheme: Farmers Training\nScheme Name: Farmers Training\nDepartment: Agriculture - Farmers Welfare Department\nOrganisation: Department\nSponsored By: State\nFunding Pattern: Rs.5000/-\nBeneficiaries: Farmers\nBenefit Type: Grants\nApplication Process: The application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level\nDescription: 50 farmers / Agricultural labourers will be trained in a cluster with the financial assistance of Rs.5000/- per training.",
+                "Scheme: Farmers Training\nSponsored By: State\nFunding Pattern: Rs.5000/-\nDescription: 50 farmers / Agricultural labourers will be trained in a cluster with the financial assistance of Rs.5000/- per training.\nOrganisation: Department\nApplication Process: The application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level\nDepartment: Agriculture - Farmers Welfare Department\nBeneficiaries: Farmers\nScheme Name: Farmers Training\nBenefit Type: Grants",
+                "Scheme: Training of Farmers on Pulses Production Technologies\nScheme: Training of Farmers on Pulses Production Technologies\nScheme Name: Training of Farmers on Pulses Production Technologies\nDepartment: Agriculture - Farmers Welfare Department\nOrganisation: Department\nSponsored By: State\nFunding Pattern: A provision of Rs.15000 per batch of 50 farmers\nBeneficiaries: Farmers\nBenefit Type: Grants\nApplication Process: The Application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level\nDescription: All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds. SC/ST 24%, Farm Women 20%",
+                "Scheme: Skill Development Training Schemes and Skill Upgradation Training Schemes\nScheme: Skill Development Training Schemes and Skill Upgradation Training Schemes\nScheme Name: Skill Development Training Schemes and Skill Upgradation Training Schemes\nDepartment: Agriculture - Farmers Welfare Department\nOrganisation: Department\nSponsored By: State\nFunding Pattern: Reimburseme nt upto 50% of the tuition fees\nBeneficiaries: Manufacturers\nBenefit Type: Incentives\nApplication Process: Not applicable.\nDescription: Skill Development training Schemes for the benefit of educated unemployed youth and Skill Upgradation training Schemes for upgrading skills of existing employees of Micro, Small and Medium Manufacturing Enterprises. Anywhere in the State\nScheme Type: Download",
+                "Scheme: Skill Development Training Schemes and Skill Upgradation Training Schemes\nSponsored By: State\nFunding Pattern: Reimburseme nt upto 50% of the tuition fees\nDescription: Skill Development training Schemes for the benefit of educated unemployed youth and Skill Upgradation training Schemes for upgrading skills of existing employees of Micro, Small and Medium Manufacturing Enterprises. Anywhere in the State\nOrganisation: Department\nScheme Type: Download\nApplication Process: Not applicable.\nDepartment: Agriculture - Farmers Welfare Department\nBeneficiaries: Manufacturers\nScheme Name: Skill Development Training Schemes and Skill Upgradation Training Schemes\nBenefit Type: Incentives",
+                "Scheme: Farmers Interest Group (FIG)\nSponsored By: State\nFunding Pattern: Rs. 400 /- to Rs. 20,000/-\nDescription: 15 farmers per group) for Agricultural crops. An assistance of Rs.5000 per group towards purchase of office equipments, purchase of technical bulletins and setting up of Library - Training and acquisition of skills by farmer Members @ Rs.4000/- per group,issue of ID cards @ Rs.400/- per group and for district level meeting @Rs.20,000/- per meeting\nOrganisation: Department\nApplication Process: The application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level\nDepartment: Agriculture - Farmers Welfare Department\nBeneficiaries: Farmers\nScheme Name: Farmers Interest Group (FIG)\nBenefit Type: Grants",
+                "Scheme: Integrated Pest Management Demonstration cum Training\nSponsored By: State\nFunding Pattern: Rs.17000/- for 30 Farmers\nDescription: A lumpsum provision of Rs.17,000 is allowed towards Demonstration of 40 Ha. each and Training per Farmers Field School through cluster approach.\nOrganisation: Department\nApplication Process: The application is to be submitted to: Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level\nDepartment: Agriculture - Farmers Welfare Department\nBeneficiaries: Farmers\nScheme Name: Integrated Pest Management Demonstration cum Training\nBenefit Type: Grants",
+                "Scheme: Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton\nSponsored By: State\nFunding Pattern: Premium ranges from Re.1 /- to Rs. 3 /- per Kg of seeds Premium for the production of Foundation class @ 7.5% to 30% over and above Local Market Rate and Certified class @ 5% to 20% over and above Local Market Rate per Kg of seed based on the oil seed\nDescription: All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. Separate allocation will be provided to SC/ST seed growers. Preference will be given to farm All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. Separate allocation will be provided to SC/ST seed growers. Preference will be given to farm women groups, Farmers Interest Groups. The farmer so desirous of enrolling himself / herself will be given a training by the authorities concerned at the beginning of each year The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment of the Cost of the seed as per the sale price fixed by the Department. The seeds supplied will have the Certification Tag issued by the Department of Seed Certification The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality. The seed Farms should be registered by the Seed Producer viz., the Assistant Director of Agriculture of the respective Blocks on payment of the requisite fees On satisfactorily fulfillment of the field standard during the entire period of the crop, the produce will be declared fit at the field level. This produce is called the Field Run Produce This produce has to satisfy the standards of physical/ genetic purity, moisture levels and germination percentage as prescribed in the Certification standards The produce after inspection by the Seed Certification Officer and with due permission will be moved to the nearest Seed Processing Unit owned by the Department of Agriculture The farmer should bear the transport cost for the transport of the seed to the Seed Processing Unit. After moving the seed to the Seed Processing Unit, initially the farmer will be paid 90% of the Minimum Support Price as declared by the Civil Supplies Department The seeds will be processed in the Seed Processing Unit in the presence of the Seed Certification Officer. On completion of the processing, sample will be drawn by the Seed Certification Officer to test the quality. This sample will be sent to the concerned Seed Testing Lab for testing. The test results will be declared on completion of the testing at the Seed Testing Labs If the seed lot fails to confirm the standards, the farmer has to repay the entire advance paid to him / her in one installment before getting back the stock. On declaration of the results by the authorities as standard the produce will be considered as Seed material Now the farmer is entitled for full payment of the cost for seeds as per the Procurement price fixed for each crop and its class. The farmer will be paid the difference of cost between the full cost eligible and the amount of advance paid as 90%.\nOrganisation: Department\nApplication Process: The application is to be submitted to Assistant Agricultural officer at the Village Level Agricultural Officer / Deputy Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level\nDepartment: Agriculture - Farmers Welfare Department\nBeneficiaries: Farmers\nScheme Name: Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton\nBenefit Type: Subsidy"
+            ],
+            "response_time_seconds": 7.73,
+            "metrics": {
+                "answer_relevancy": {
+                    "score": 1.0,
+                    "threshold": 0.8,
+                    "passed": true,
+                    "reason": "The score is 1.00 because the response fully addresses the question about training schemes for farmers without including any irrelevant information."
+                },
+                "faithfulness": {
+                    "score": 1.0,
+                    "threshold": 0.85,
+                    "passed": true,
+                    "reason": "The score is 1.00 because there are no contradictions, indicating the actual output is fully faithful to the retrieval context. Great job maintaining accuracy!"
+                },
+                "contextual_relevancy": {
+                    "score": 0.6702,
+                    "threshold": 0.7,
+                    "passed": false,
+                    "reason": "The score is 0.67 because while many statements such as 'Scheme: Training to Farmers', 'Beneficiaries: Farmers', and 'Funding Pattern: Rs.300 per farmer for 2 days.' directly address training schemes for farmers, a significant portion of the context is irrelevant, focusing on manufacturers, seed supply, and administrative details unrelated to farmer training schemes."
+                }
+            },
+            "all_passed": false,
+            "status": "completed"
+        }
+    ]
+}
