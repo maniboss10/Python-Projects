@@ -2,3 +2,12 @@ fastapi
 uvicorn
 pytest
 httpx
+neo4j>=5,<7
+python-dotenv
+python-multipart
+langchain-community
+langchain-text-splitters
+langchain-openai
+openai>=2
+pypdf
+faiss-cpu
